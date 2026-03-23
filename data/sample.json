@@ -1,0 +1,24 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_email": "cliente1@email.com",
+    "reason": "Producto defectuoso, no enciende",
+    "image_path": "evidencia_defecto.jpg"
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_email": "cliente2@email.com",
+    "reason": "Recibí un producto diferente al que pedí"
+  },
+  {
+    "order_id": "ORD-1005",
+    "customer_email": "cliente5@email.com",
+    "reason": "No me gustó el color",
+    "image_path": "foto_producto.jpg"
+  },
+  {
+    "order_id": "ORD-0000",
+    "customer_email": "fantasma@email.com",
+    "reason": "Quiero devolver mi pedido"
+  }
+]
